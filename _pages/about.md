@@ -31,7 +31,7 @@ Hi! I am Kai Yang (杨铠), a second-year Ph.D. student in Electrical and Comput
 
 <span class='anchor' id='vspo'></span>
 <div class='paper-box'>
-<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/VSPO.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[NeurIPS 2026]** [VSPO: Vector-Steered Policy Optimization for Behavioral Control](https://arxiv.org/abs/2605.15604)
@@ -51,7 +51,7 @@ Xuechen Zhang\*, Zijian Huang\*, **Kai Yang**, Weijia Zhang, Jiasi Chen, Samet O
 
 <span class='anchor' id='harbor-index'></span>
 <div class='paper-box'>
-<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/harbor-index.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[NeurIPS 2026 ED Track]** [Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation
@@ -71,7 +71,7 @@ Lin Shi, Haowei Lin, ..., **Kai Yang** (Adapter Contributor), ..., Mike Merrill,
 
 <span class='anchor' id='hallucination-graph'></span>
 <div class='paper-box'>
-<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/hallucination-graph.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[ICML 2026]** [When Do Hallucinations Arise? A Graph Perspective on the Evolution of Path Reuse and Path Compression](https://arxiv.org/abs/2604.03557)
@@ -90,7 +90,7 @@ Xinnan Dai, **Kai Yang**, Cheng Luo, Shenglai Zeng, Kai Guo, Jiliang Tang
 
 <span class='anchor' id='substructure-graph'></span>
 <div class='paper-box'>
-<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/substructure-graph.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[NeurIPS 2025]** [From Sequence to Structure: Uncovering Substructure Reasoning in Transformers](https://arxiv.org/abs/2507.10435)
