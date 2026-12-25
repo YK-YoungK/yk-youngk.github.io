@@ -29,12 +29,13 @@ Hi! I am Kai Yang (杨铠), a second-year Ph.D. student in Electrical and Comput
 
 
 <span class='anchor' id='precision'></span>
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box'>
+<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
 <div class='paper-box-text' markdown="1">
 
 **[NeurIPS 2025]** [From Sequence to Structure: Uncovering Substructure Reasoning in Transformers](https://arxiv.org/abs/2507.10435)
 
- Xinnan Dai\*, **Kai Yang\***, Jay Revolinsky, Kai Guo, Aoran Wang, Bohang Zhang, Jiliang Tang
+Xinnan Dai\*, **Kai Yang\***, Jay Revolinsky, Kai Guo, Aoran Wang, Bohang Zhang, Jiliang Tang
 
 <!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
 
