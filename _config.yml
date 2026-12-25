@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Kai Yang (杨铠)"
-description              : "Undergraduate student in Turing Class, Peking University."
+description              : "Second year Ph.D. student in University of Michigan, Ann Arbor."
 repository               : "Yk-YoungK/yk-youngk.github.io"
 url                      : "http://localhost:4000"
 baseurl                  : ""
@@ -26,11 +26,11 @@ author:
   name             : "Kai Yang"
   avatar           : "images/profile.png"
   bio              : "杨铠"
-  location         : "Beijing, China"
+  location         : "Ann Arbor, Michigan, United States"
   employer         : 
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=GODkQEkAAAAJ&hl=en"
-  email            : "yk.youngkai@gmail.com"
+  googlescholar    : "https://scholar.google.com/citations?user=F_5tfUMAAAAJ&hl=en"
+  email            : "yangkai@umich.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -47,7 +47,7 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : https://orcid.org/0009-0006-4848-7382 # e.g., "https://orcid.org/xxxx"
+  orcid            : # https://orcid.org/0009-0006-4848-7382 # e.g., "https://orcid.org/xxxx"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
