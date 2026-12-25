@@ -59,6 +59,11 @@ Xuechen Zhang\*, Zijian Huang\*, **Kai Yang**, Weijia Zhang, Jiasi Chen, Samet O
 
 Lin Shi, Haowei Lin, ..., **Kai Yang** (Adapter Contributor), ..., Mike Merrill, Ludwig Schmidt, Alex Shaw
 
+[[Harbor Framework and Adapters](https://github.com/harbor-framework/harbor)]
+[[Harbor-Index](https://github.com/harbor-framework/harbor-index)]
+
+
+
 <!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
 
 <!-- - Identify numerical precision as a key factor influencing the effectiveness of LLMs in arithmetic tasks.
@@ -96,6 +101,8 @@ Xinnan Dai, **Kai Yang**, Cheng Luo, Shenglai Zeng, Kai Guo, Jiliang Tang
 **[NeurIPS 2025]** [From Sequence to Structure: Uncovering Substructure Reasoning in Transformers](https://arxiv.org/abs/2507.10435)
 
 Xinnan Dai\*, **Kai Yang\***, Jay Revolinsky, Kai Guo, Aoran Wang, Bohang Zhang, Jiliang Tang
+
+[[Code](https://github.com/DDigimon/From_Sequence_to_Structure)]
 
 <!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
 
