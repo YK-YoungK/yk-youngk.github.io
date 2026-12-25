@@ -27,6 +27,26 @@ Hi! I am Kai Yang (杨铠), a second-year Ph.D. student in Electrical and Comput
 \* denotes equal contribution. 
 
 
+
+<span class='anchor' id='precision'></span>
+<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-text' markdown="1">
+
+**[NeurIPS 2025]** [From Sequence to Structure: Uncovering Substructure Reasoning in Transformers](https://arxiv.org/abs/2507.10435)
+
+ Xinnan Dai\*, **Kai Yang\***, Jay Revolinsky, Kai Guo, Aoran Wang, Bohang Zhang, Jiliang Tang
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
+
+<!-- - Identify numerical precision as a key factor influencing the effectiveness of LLMs in arithmetic tasks.
+- Theoretically demonstrate that Transformers with low numerical precision fail to address elementary arithmetic tasks such as iterated addition and integer multiplication, unless the model size increases super-polynomially with respect to the input length.
+- Theoretically prove that Transformers with standard numerical precision can efficiently handle elementary arithmetic tasks with moderate model sizes. -->
+</div>
+</div>
+
+
+
+
 <span class='anchor' id='contextures'></span>
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025</div><img src='images/500x300.png' alt="sym" width="100%"></div></div> -->
