@@ -28,7 +28,67 @@ Hi! I am Kai Yang (杨铠), a second-year Ph.D. student in Electrical and Comput
 
 
 
-<span class='anchor' id='precision'></span>
+
+<span class='anchor' id='vspo'></span>
+<div class='paper-box'>
+<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-text' markdown="1">
+
+**[NeurIPS 2026]** [VSPO: Vector-Steered Policy Optimization for Behavioral Control](https://arxiv.org/abs/2605.15604)
+
+Xuechen Zhang\*, Zijian Huang\*, **Kai Yang**, Weijia Zhang, Jiasi Chen, Samet Oymak
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
+
+<!-- - Identify numerical precision as a key factor influencing the effectiveness of LLMs in arithmetic tasks.
+- Theoretically demonstrate that Transformers with low numerical precision fail to address elementary arithmetic tasks such as iterated addition and integer multiplication, unless the model size increases super-polynomially with respect to the input length.
+- Theoretically prove that Transformers with standard numerical precision can efficiently handle elementary arithmetic tasks with moderate model sizes. -->
+</div>
+</div>
+
+
+
+
+<span class='anchor' id='harbor-index'></span>
+<div class='paper-box'>
+<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-text' markdown="1">
+
+**[NeurIPS 2026 ED Track]** [Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation
+](https://arxiv.org/abs/2609.04298)
+
+Lin Shi, Haowei Lin, ..., **Kai Yang** (Adapter Contributor), ..., Mike Merrill, Ludwig Schmidt, Alex Shaw
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
+
+<!-- - Identify numerical precision as a key factor influencing the effectiveness of LLMs in arithmetic tasks.
+- Theoretically demonstrate that Transformers with low numerical precision fail to address elementary arithmetic tasks such as iterated addition and integer multiplication, unless the model size increases super-polynomially with respect to the input length.
+- Theoretically prove that Transformers with standard numerical precision can efficiently handle elementary arithmetic tasks with moderate model sizes. -->
+</div>
+</div>
+
+
+
+<span class='anchor' id='hallucination-graph'></span>
+<div class='paper-box'>
+<!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
+<div class='paper-box-text' markdown="1">
+
+**[ICML 2026]** [When Do Hallucinations Arise? A Graph Perspective on the Evolution of Path Reuse and Path Compression](https://arxiv.org/abs/2604.03557)
+
+Xinnan Dai, **Kai Yang**, Cheng Luo, Shenglai Zeng, Kai Guo, Jiliang Tang
+
+<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
+
+<!-- - Identify numerical precision as a key factor influencing the effectiveness of LLMs in arithmetic tasks.
+- Theoretically demonstrate that Transformers with low numerical precision fail to address elementary arithmetic tasks such as iterated addition and integer multiplication, unless the model size increases super-polynomially with respect to the input length.
+- Theoretically prove that Transformers with standard numerical precision can efficiently handle elementary arithmetic tasks with moderate model sizes. -->
+</div>
+</div>
+
+
+
+<span class='anchor' id='substructure-graph'></span>
 <div class='paper-box'>
 <!-- <div class='paper-box-image'><div><div class="badge"></div><img src='{{ site.baseurl }}/images/publications/precision.png' alt="sym" width="100%"></div></div> -->
 <div class='paper-box-text' markdown="1">
